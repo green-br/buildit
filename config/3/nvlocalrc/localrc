@@ -20,4 +20,3 @@ set GCCVERSION=120300;
 set GCCNAME=gcc-12;
 set LOCALDEFS=__STDC_HOSTED__;
 export PGI=$COMPBASE;
-# makelocalrc executed by tgreen.brics Fri Mar 28 20:18:49 UTC 2025
